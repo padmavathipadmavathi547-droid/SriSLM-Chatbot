@@ -1,0 +1,37 @@
+step     1/3000 | loss 4.6153 |     1s
+step   100/3000 | loss 1.4681 |    10s
+step   200/3000 | loss 0.2775 |    19s
+step   300/3000 | loss 0.1453 |    28s
+step   400/3000 | loss 0.1238 |    37s
+step   500/3000 | loss 0.1102 |    47s
+   sample -> what is your name? | My name is SriSLM. I was created by Sri Renukadevi S.
+step   600/3000 | loss 0.0966 |    57s
+step   700/3000 | loss 0.1048 |    67s
+step   800/3000 | loss 0.0970 |    76s
+step   900/3000 | loss 0.0984 |    86s
+step  1000/3000 | loss 0.0919 |    97s
+   sample -> what is your name? | My name is SriSLM. I was created by Sri Renukadevi S.
+step  1100/3000 | loss 0.0921 |   107s
+step  1200/3000 | loss 0.0914 |   118s
+step  1300/3000 | loss 0.0865 |   128s
+step  1400/3000 | loss 0.0815 |   138s
+step  1500/3000 | loss 0.0872 |   148s
+   sample -> what is your name? | I am SriSLM, a small language model built from scratch for Sri Renukadevi S.
+step  1600/3000 | loss 0.0889 |   159s
+step  1700/3000 | loss 0.0792 |   169s
+step  1800/3000 | loss 0.0881 |   179s
+step  1900/3000 | loss 0.0818 |   189s
+step  2000/3000 | loss 0.0788 |   199s
+   sample -> what is your name? | My name is SriSLM. I was created by Sri Renukadevi S.
+step  2100/3000 | loss 0.0786 |   210s
+step  2200/3000 | loss 0.0821 |   220s
+step  2300/3000 | loss 0.0821 |   230s
+step  2400/3000 | loss 0.0816 |   240s
+step  2500/3000 | loss 0.0761 |   250s
+   sample -> what is your name? | My name is SriSLM. I was created by Sri Renukadevi S.
+step  2600/3000 | loss 0.0768 |   261s
+step  2700/3000 | loss 0.0767 |   271s
+step  2800/3000 | loss 0.0775 |   281s
+step  2900/3000 | loss 0.0738 |   291s
+step  3000/3000 | loss 0.0771 |   301s
+   sample -> what is your name? | My name is SriSLM. I was created by Sri Renukadevi S.
